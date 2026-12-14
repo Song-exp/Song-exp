@@ -11,7 +11,7 @@
 | [AgentDataKit](https://github.com/Song-exp/AgentDataKit) | AI 에이전트 학습용 합성 데이터셋을 생성·검증·평가하는 도구. PyPI 배포 |
 | [miraeassetfesta](https://github.com/Song-exp/miraeassetfesta) | 미래에셋 AI Festival. 온톨로지·지식 그래프 기반 금융상품 질의응답 에이전트 (Text-to-SQL) |
 | [lotte_ax](https://github.com/Song-exp/lotte_ax) | LOTTE AX CHALLENGE 2026. 홈쇼핑 혜택(카드 할인·사은품)의 증분 효과 추정, MD 대시보드, 챗 에이전트 |
-| [about_money](https://github.com/Song-exp/about_money) | TMI. 대학생용 결제 혜택 비교 지도와 장학금 매칭·신청서 초안 챗봇 (FastAPI·React). 최우수상 |
+| [about_money](https://github.com/Song-exp/about_money) | TMI. 대학생용 결제 혜택 비교 지도와 장학금 매칭·신청서 초안 챗봇 (FastAPI·React). KHU Nexus 우수상, AI·SW 융합 페스티벌 최우수상 |
 | [Upstage-qa-dataset-builder](https://github.com/Song-exp/Upstage-qa-dataset-builder) | 한국 Public API 기반 AI Agent QA 시나리오 데이터셋 구축 (Upstage Solar) |
 | [llm-room-booking-chatbot](https://github.com/Song-exp/llm-room-booking-chatbot) | 교내 공간 대여 LLM 챗봇. Google Sheets 실시간 예약 현황과 RAG 강의실 추천 |
 
